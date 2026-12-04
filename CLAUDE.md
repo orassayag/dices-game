@@ -223,7 +223,7 @@ Standing developer preferences (from `~/.claude/bank/preferences.md`):
 - Never ask about branch choice ("You're on the default branch. How should /master proceed?") — auto-create the feature branch without asking.
 - Once a stage is done and it's not the last step, don't suggest "/master approve" — just say which command continues to the next stage (or how to give feedback). Suggest "/master approve" only at the last stage.
 - For `/backup` — when done, print only that it's done with the folder name, nothing else.
-- When changing the agentic-project-workflow repo, always write a plain-language `.git/version-note.md` (one bullet per real change, non-developer-readable) before the turn ends.
+- When changing the agentic-sdlc-factory repo, always write a plain-language `.git/version-note.md` (one bullet per real change, non-developer-readable) before the turn ends.
 - For "/master approve", ensure a README.md exists with clear, simple instructions on how to run the app.
 - Every new skill defaults to `disable-model-invocation: true` unless it must be model-auto-invocable.
 
